@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yadzeev · Desenvolvimento de Software</title>
+  <meta name="description" content="Yadzeev desenvolve sites, sistemas web, aplicativos, bots e ferramentas sob medida. Conheça os projetos e entre em contato.">
+  <meta name="theme-color" content="#0F1118">
+  <link rel="icon" href="img/marca.svg" type="image/svg+xml">
+  <meta property="og:title" content="Yadzeev · Desenvolvimento de Software">
+  <meta property="og:description" content="Sites, sistemas, aplicativos, bots e ferramentas sob medida.">
+  <meta property="og:url" content="https://yadzeev.com.br/">
+  <meta property="og:image" content="https://yadzeev.com.br/img/marca.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="topo-marca" href="#inicio" aria-label="Yadzeev, início">
+      <img src="img/marca.svg" alt="" width="36" height="36">
+      <span>YADZEEV</span>
+    </a>
+    <nav class="topo-nav" aria-label="Seções">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato" class="topo-cta">Contato</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <img class="hero-marca" src="img/marca.svg" alt="Logo da Yadzeev: um lobo uivando diante da lua" width="280" height="280">
+      <h1>YADZEEV</h1>
+      <div class="ornamento" aria-hidden="true"><span></span><i></i><span></span></div>
+      <p class="hero-sub">Desenvolvimento de software</p>
+      <p class="hero-texto">Sites, sistemas, aplicativos e bots feitos sob medida, do primeiro esboço até o servidor no ar.</p>
+      <div class="hero-acoes">
+        <a class="botao botao-ouro" href="#contato">Fale com a gente</a>
+        <a class="botao" href="#projetos">Ver projetos</a>
+      </div>
+    </section>
+
+    <section id="servicos" class="secao">
+      <p class="rotulo">O que fazemos</p>
+      <h2>Serviços</h2>
+      <div class="grade-servicos">
+        <article class="servico">
+          <h3>Sites e sistemas web</h3>
+          <p>Portais, painéis administrativos, comunidades com login, feed e chat em tempo real.</p>
+        </article>
+        <article class="servico">
+          <h3>Aplicativos</h3>
+          <p>Apps para Android, iOS e web a partir de um só código, com servidor próprio quando precisa.</p>
+        </article>
+        <article class="servico">
+          <h3>Bots e automações</h3>
+          <p>Bots de Discord, moderação, eventos, integrações e rotinas que tiram trabalho repetitivo do seu dia.</p>
+        </article>
+        <article class="servico">
+          <h3>Jogos e ferramentas de RPG</h3>
+          <p>Mesas virtuais, fichas, ferramentas para mestres e jogos independentes.</p>
+        </article>
+        <article class="servico">
+          <h3>Hospedagem e manutenção</h3>
+          <p>Colocamos no ar, com domínio, HTTPS e backup diário, e cuidamos depois da entrega.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <p class="rotulo">Portfólio</p>
+      <h2>Projetos</h2>
+      <div class="grade-projetos">
+        <article class="projeto">
+          <div class="projeto-topo">
+            <h3>Távola</h3>
+            <span class="selo selo-ar">No ar</span>
+          </div>
+          <p>Mesa virtual de RPG para Tormenta20: fichas, arena com mapa, bestiário e mestre e jogadores sincronizados em tempo real, até pelo celular.</p>
+          <ul class="tags"><li>TypeScript</li><li>Node</li><li>WebSocket</li><li>PostgreSQL</li></ul>
+          <a class="projeto-link" href="https://tavolat20.com.br" target="_blank" rel="noopener">tavolat20.com.br <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto">
+          <div class="projeto-topo">
+            <h3>Gatuno de Estrelas</h3>
+            <span class="selo selo-ar">No ar</span>
+          </div>
+          <p>Portal de um estúdio indie e sua comunidade: jogos para baixar, mangás e light novels por capítulo, feed social e chat em tempo real.</p>
+          <ul class="tags"><li>Python</li><li>Django</li><li>Channels</li><li>PostgreSQL</li></ul>
+          <a class="projeto-link" href="https://gatunoestrelas.com.br" target="_blank" rel="noopener">gatunoestrelas.com.br <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto">
+          <div class="projeto-topo">
+            <h3>Nevana</h3>
+            <span class="selo selo-ar">Em uso</span>
+          </div>
+          <p>Bot único da comunidade indie BR no Discord: moderação, advertências, registros automáticos, eventos, game jams e votações.</p>
+          <ul class="tags"><li>Python</li><li>discord.py</li></ul>
+        </article>
+        <article class="projeto">
+          <div class="projeto-topo">
+            <h3>Códice · NAVICity</h3>
+            <span class="selo">Acadêmico</span>
+          </div>
+          <p>Aplicativo com companheiros virtuais, os NAVIs, que continuam vivendo numa cidade simulada no servidor. Temas claro e escuro e arte vetorial própria.</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>Go</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Projeto-Codice" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto">
+          <div class="projeto-topo">
+            <h3>Caminho de Narciso</h3>
+            <span class="selo">Jogo</span>
+          </div>
+          <p>Jogo de terror feito na Godot, com foco em ambientação e direção de arte.</p>
+          <ul class="tags"><li>Godot</li><li>GDScript</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Caminho-de-Narciso" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="secao contato">
+      <p class="rotulo">Vamos conversar</p>
+      <h2>Contato</h2>
+      <p class="contato-texto">Tem uma ideia, um sistema para tirar do papel ou algo que precisa de ajuste? Conte um pouco do que você precisa e respondemos por e-mail.</p>
+      <form class="formulario" id="formulario" novalidate>
+        <label>Seu nome
+          <input name="nome" autocomplete="name" required>
+        </label>
+        <label>Assunto
+          <select name="assunto">
+            <option>Site ou sistema web</option>
+            <option>Aplicativo</option>
+            <option>Bot ou automação</option>
+            <option>Jogo ou ferramenta de RPG</option>
+            <option>Outro assunto</option>
+          </select>
+        </label>
+        <label class="largo">Mensagem
+          <textarea name="mensagem" rows="5" required placeholder="O que você precisa, prazo, referências..."></textarea>
+        </label>
+        <p class="formulario-erro" id="formulario-erro" role="alert"></p>
+        <button class="botao botao-ouro" type="submit">Escrever e-mail</button>
+      </form>
+      <div class="contato-canais">
+        <a href="mailto:contato@yadzeev.com.br">contato@yadzeev.com.br</a>
+        <a href="https://github.com/yadzeev" target="_blank" rel="noopener">github.com/yadzeev</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <img src="img/marca.svg" alt="" width="28" height="28">
+    <span>© <span id="ano">2026</span> Yadzeev · Desenvolvimento de software</span>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+    document.getElementById('formulario').addEventListener('submit', function (e) {
+      e.preventDefault();
+      var f = e.target, erro = document.getElementById('formulario-erro');
+      var nome = f.nome.value.trim(), msg = f.mensagem.value.trim();
+      if (!nome || !msg) { erro.textContent = 'Preencha seu nome e a mensagem.'; return; }
+      erro.textContent = '';
+      var assunto = f.assunto.value + ' (' + nome + ')';
+      location.href = 'mailto:contato@yadzeev.com.br?subject=' + encodeURIComponent(assunto) +
+        '&body=' + encodeURIComponent(msg + '\n\n— ' + nome);
+    });
+  </script>
+</body>
+</html>
