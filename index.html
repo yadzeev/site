@@ -44,7 +44,7 @@
           </div>
           <ul class="hero-numeros">
             <li><b>2</b> sites no ar</li>
-            <li><b>1</b> bot em uso</li>
+            <li><b>15+</b> projetos</li>
             <li><b>100%</b> hospedagem própria</li>
           </ul>
         </div>
@@ -144,26 +144,121 @@
             <a class="projeto-link" href="https://gatunoestrelas.com.br" target="_blank" rel="noopener">Visitar gatunoestrelas.com.br <span aria-hidden="true">↗</span></a>
           </div>
         </article>
+        <article class="projeto projeto-destaque projeto-largo">
+          <a class="janela" href="https://github.com/RamonCout0/Sala33" target="_blank" rel="noopener" aria-label="Abrir a Sala 33 no GitHub">
+            <span class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span class="janela-url">github.com/RamonCout0/Sala33</span></span>
+            <span class="janela-tela"><img src="img/projetos/sala33.png" alt="Arte da Sala 33: personagens em pixel art noir diante da porta de número 33" width="1280" height="400" loading="lazy"></span>
+          </a>
+          <div class="projeto-corpo">
+            <div class="projeto-topo">
+              <h3>Sala 33</h3>
+              <span class="selo">Open source</span>
+            </div>
+            <p>MMO de chat em 2D com estética noir retrô: 12 salas interligadas, trilha sonora por sala, amigos e mensagens privadas, e minigames multiplayer como Pong, Duelo de Aura e xadrez com ranking Elo. Instalável como app e aberto a mods.</p>
+            <ul class="tags"><li>JavaScript</li><li>Canvas 2D</li><li>Vite</li><li>Python</li><li>WebSocket</li><li>PostgreSQL</li><li>PWA</li></ul>
+            <a class="projeto-link" href="https://github.com/RamonCout0/Sala33" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
-      <div class="grade-projetos">
-        <article class="projeto">
+      <div class="filtros" role="group" aria-label="Filtrar projetos">
+        <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-filtro="web" aria-pressed="false">Web e apps</button>
+        <button type="button" class="filtro" data-filtro="bots" aria-pressed="false">Bots e IA</button>
+        <button type="button" class="filtro" data-filtro="auto" aria-pressed="false">Automação</button>
+        <button type="button" class="filtro" data-filtro="jogos" aria-pressed="false">Jogos e mods</button>
+      </div>
+      <div class="grade-projetos" id="grade-projetos">
+        <article class="projeto" data-cat="web">
+          <div class="projeto-topo">
+            <h3>Códice · NAVICity</h3>
+            <span class="selo">Acadêmico</span>
+          </div>
+          <p>Aplicativo de diário em que uma criatura digital, o NAVI, aprende com a convivência e continua vivendo numa cidade simulada no servidor.</p>
+          <ul class="tags"><li>Flutter</li><li>Dart</li><li>Go</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Projeto-Codice" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="web">
+          <div class="projeto-topo">
+            <h3>Crônicas Artonianas</h3>
+            <span class="selo">Web</span>
+          </div>
+          <p>Mapa interativo de Arton em 1410, desenhado em vetor, com territórios editáveis, régua em quilômetros e calendário artoniano para campanhas de Tormenta20.</p>
+          <ul class="tags"><li>JavaScript</li><li>SVG</li><li>Python</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Guerra_Artoniana" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="web">
+          <div class="projeto-topo">
+            <h3>ANALOG//LAB</h3>
+            <span class="selo">Web</span>
+          </div>
+          <p>Editor de fotos no navegador com visual de VHS, câmera de segurança e TV de tubo: camadas, dezenas de efeitos, modo animado e gravação de vídeo. Nada sai do computador.</p>
+          <ul class="tags"><li>JavaScript</li><li>Canvas</li><li>HTML</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/analog-lab" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="bots">
           <div class="projeto-topo">
             <h3>Nevana</h3>
             <span class="selo selo-ar">Em uso</span>
           </div>
           <p>Bot único da comunidade indie BR no Discord: moderação, advertências, registros automáticos, eventos, game jams e votações.</p>
-          <ul class="tags"><li>Python</li><li>discord.py</li></ul>
+          <ul class="tags"><li>Python</li><li>discord.py</li><li>Docker</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/nevana" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="projeto">
+        <article class="projeto" data-cat="bots">
           <div class="projeto-topo">
-            <h3>Códice · NAVICity</h3>
-            <span class="selo">Acadêmico</span>
+            <h3>Alice</h3>
+            <span class="selo">IA local</span>
           </div>
-          <p>Aplicativo com companheiros virtuais, os NAVIs, que continuam vivendo numa cidade simulada no servidor. Temas claro e escuro e arte vetorial própria.</p>
-          <ul class="tags"><li>Flutter</li><li>Dart</li><li>Go</li></ul>
-          <a class="projeto-link" href="https://github.com/RamonCout0/Projeto-Codice" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+          <p>Companheira de Discord que roda inteira no PC com Ollama: conversa, pesquisa na web, mestra Tormenta20, gera imagens, fala e toca música na call.</p>
+          <ul class="tags"><li>Python</li><li>Ollama</li><li>discord.py</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Alice" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
         </article>
-        <article class="projeto">
+        <article class="projeto" data-cat="bots">
+          <div class="projeto-topo">
+            <h3>Shugo Build</h3>
+            <span class="selo">Bot</span>
+          </div>
+          <p>Bot de Discord que monta a build de cada classe de AION 2 a partir dos jogadores do topo, atualiza sozinho e compara o meta coreano com o global.</p>
+          <ul class="tags"><li>Python</li><li>Docker</li><li>discord.py</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Shugo-Build" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="auto">
+          <div class="projeto-topo">
+            <h3>Argos</h3>
+            <span class="selo">Segurança</span>
+          </div>
+          <p>Confere brechas no seu projeto antes da produção, com relatório em HTML e interface gráfica, pensando na LGPD. Roda só em ambiente de desenvolvimento.</p>
+          <ul class="tags"><li>Python</li><li>JavaScript</li><li>HTML</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/Argos" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="auto">
+          <div class="projeto-topo">
+            <h3>Legis Marcador</h3>
+            <span class="selo">Automação</span>
+          </div>
+          <p>Assiste ao vídeo de uma sessão da Câmara e sugere os marcadores: quem abriu, quem falou na tribuna, quem deu aparte e o minuto exato de cada fala.</p>
+          <ul class="tags"><li>Python</li><li>HTML</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/legis-marcador" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="auto">
+          <div class="projeto-topo">
+            <h3>Automação SAPL</h3>
+            <span class="selo">Automação</span>
+          </div>
+          <p>Separa um PDF escaneado com várias indicações, extrai os campos e abre o formulário do SAPL já preenchido. Tudo local, com Ollama opcional.</p>
+          <ul class="tags"><li>Python</li><li>Ollama</li><li>OCR</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/SAPL-Parnamirim" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="auto">
+          <div class="projeto-topo">
+            <h3>Tarjador de PDFs</h3>
+            <span class="selo">Ferramenta</span>
+          </div>
+          <p>Abre um PDF e tarja CPFs e dados sensíveis arrastando o mouse. Funciona offline, sem enviar arquivo para lugar nenhum.</p>
+          <ul class="tags"><li>Python</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/tarjador-pdfs" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="jogos">
           <div class="projeto-topo">
             <h3>Caminho de Narciso</h3>
             <span class="selo">Jogo</span>
@@ -171,6 +266,33 @@
           <p>Jogo de terror feito na Godot, com foco em ambientação e direção de arte.</p>
           <ul class="tags"><li>Godot</li><li>GDScript</li></ul>
           <a class="projeto-link" href="https://github.com/RamonCout0/Caminho-de-Narciso" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="jogos">
+          <div class="projeto-topo">
+            <h3>TorCraft</h3>
+            <span class="selo">Mod</span>
+          </div>
+          <p>Mod de Minecraft para jogar RPG de mesa dentro do jogo: mesa de aventuras, tabuleiro de combate, tokens, dados e terreno com blocos reais.</p>
+          <ul class="tags"><li>Java</li><li>NeoForge</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/TorCraft" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="jogos">
+          <div class="projeto-topo">
+            <h3>Ascensão Astral</h3>
+            <span class="selo">Mod</span>
+          </div>
+          <p>Raids de MMORPG dentro do Terraria, como mod para o tModLoader.</p>
+          <ul class="tags"><li>C#</li><li>tModLoader</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/AstrianMod" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="projeto" data-cat="jogos">
+          <div class="projeto-topo">
+            <h3>Chipforge Studio</h3>
+            <span class="selo">Áudio</span>
+          </div>
+          <p>DAW de chiptune com piano roll, síntese 8 e 16 bits e um medidor de harmonia que explica, em português, se a música está soando bem.</p>
+          <ul class="tags"><li>Python</li><li>Áudio</li></ul>
+          <a class="projeto-link" href="https://github.com/RamonCout0/chipforge" target="_blank" rel="noopener">Código no GitHub <span aria-hidden="true">↗</span></a>
         </article>
       </div>
     </section>
@@ -301,6 +423,18 @@
         arte.style.transform = 'translate(' + (x * -18).toFixed(1) + 'px,' + (y * -12).toFixed(1) + 'px)';
       });
       hero.addEventListener('pointerleave', function () { arte.style.transform = ''; });
+    })();
+
+    // Filtro dos projetos
+    (function () {
+      var bts = document.querySelectorAll('.filtro'), cards = document.querySelectorAll('#grade-projetos .projeto');
+      bts.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var f = b.dataset.filtro;
+          bts.forEach(function (x) { var on = x === b; x.classList.toggle('ativo', on); x.setAttribute('aria-pressed', on); });
+          cards.forEach(function (c) { c.hidden = f !== 'todos' && c.dataset.cat !== f; });
+        });
+      });
     })();
 
     document.getElementById('ano').textContent = new Date().getFullYear();
