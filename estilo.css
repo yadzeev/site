@@ -44,25 +44,97 @@ a { color: inherit; }
 
 /* Hero */
 .hero {
-  min-height: calc(100vh - 61px);
-  display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-align: center;
-  padding: 56px 16px 72px;
-  background: radial-gradient(ellipse 60% 50% at 50% 38%, rgba(217, 181, 106, .10), transparent 70%);
+  position: relative; overflow: hidden; isolation: isolate;
+  min-height: calc(100svh - 61px);
+  display: flex; flex-direction: column; justify-content: center;
+  padding: 48px clamp(16px, 4vw, 48px) clamp(140px, 18vw, 220px);
+  background:
+    radial-gradient(ellipse 50% 45% at 72% 42%, rgba(217, 181, 106, .16), transparent 70%),
+    linear-gradient(180deg, #07080C 0%, #0C0E16 45%, #1A1D2B 88%, #1A1D2B 100%);
 }
-.hero-marca { width: clamp(180px, 34vw, 280px); height: auto; filter: drop-shadow(0 0 60px rgba(217, 181, 106, .22)); }
-.hero h1 {
-  margin: 28px 0 0;
-  font: 700 clamp(40px, 9vw, 76px)/1 var(--serifa);
-  letter-spacing: .16em; padding-left: .16em;
-  color: var(--ouro);
+.hero-ceu { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+.hero-conteudo {
+  width: 100%; max-width: 1180px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: clamp(24px, 5vw, 64px);
 }
-.ornamento { display: flex; align-items: center; gap: 14px; margin: 18px 0 14px; }
-.ornamento span { width: clamp(60px, 14vw, 120px); height: 2px; background: var(--ouro); }
-.ornamento i { width: 12px; height: 12px; background: var(--ouro); transform: rotate(45deg); }
-.hero-sub { margin: 0; font: 500 clamp(15px, 2.4vw, 19px) var(--serifa); letter-spacing: .22em; text-transform: uppercase; color: var(--texto); }
-.hero-texto { max-width: 520px; margin: 18px 0 0; color: var(--texto-2); font-size: 17px; }
-.hero-acoes { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 32px; }
+.hero-rotulo { margin-bottom: 18px; }
+.hero-titulo {
+  margin: 0; font: 700 clamp(36px, 5.6vw, 68px)/1.08 var(--serifa); letter-spacing: .01em;
+  color: var(--texto); text-wrap: balance;
+}
+.troca { color: var(--ouro); white-space: nowrap; text-shadow: 0 0 32px rgba(217, 181, 106, .35); }
+.cursor {
+  display: inline-block; width: .08em; height: .85em; margin-left: .06em; vertical-align: -.06em;
+  background: var(--ouro); animation: piscar 1s steps(1) infinite;
+}
+@keyframes piscar { 50% { opacity: 0; } }
+.hero-texto { max-width: 520px; margin: 22px 0 0; color: var(--texto-2); font-size: 18px; }
+.hero-acoes { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px; }
+.hero-numeros { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 40px 0 0; padding: 0; list-style: none; color: var(--texto-2); font-size: 14px; }
+.hero-numeros b { display: block; font: 700 26px/1.1 var(--serifa); color: var(--ouro); }
+
+.hero-arte { position: relative; display: flex; flex-direction: column; align-items: center; transition: transform .4s ease-out; }
+.hero-marca { position: relative; width: clamp(220px, 30vw, 360px); height: auto; border-radius: 50%; z-index: 1; }
+.lua-halo {
+  position: absolute; top: 50%; left: 50%; width: 220%; aspect-ratio: 1; translate: -50% -50%;
+  background: radial-gradient(circle, rgba(217, 181, 106, .42) 0%, rgba(217, 181, 106, .18) 24%, rgba(217, 181, 106, .06) 42%, transparent 62%);
+  pointer-events: none; animation: respirar 6s ease-in-out infinite;
+}
+@keyframes respirar { 50% { opacity: .7; transform: scale(1.06); } }
+.hero-lua { position: relative; display: grid; place-items: center; }
+.hero-lua > * { grid-area: 1 / 1; }
+.uivo {
+  width: clamp(220px, 30vw, 360px); aspect-ratio: 1; border-radius: 50%;
+  border: 1.5px solid rgba(217, 181, 106, .55); opacity: 0;
+  animation: uivo 6s cubic-bezier(.2, .6, .3, 1) infinite;
+}
+.uivo:nth-of-type(2) { animation-delay: 2s; }
+.uivo:nth-of-type(3) { animation-delay: 4s; }
+@keyframes uivo { 0% { transform: scale(1); opacity: .7; } 100% { transform: scale(1.9); opacity: 0; } }
+.hero-nome {
+  margin: 26px 0 0; font: 700 clamp(26px, 3.4vw, 40px)/1 var(--serifa);
+  letter-spacing: .22em; padding-left: .22em; color: var(--ouro);
+}
+.ornamento { display: flex; align-items: center; gap: 12px; margin-top: 12px; }
+.ornamento span { width: clamp(50px, 8vw, 90px); height: 2px; background: var(--ouro); }
+.ornamento i { width: 10px; height: 10px; background: var(--ouro); transform: rotate(45deg); }
+
+.hero-floresta { position: absolute; left: 0; right: 0; bottom: -1px; width: 100%; height: clamp(150px, 20vw, 260px); }
+.arvores-longe { fill: #141724; }
+.arvores-perto { fill: var(--fundo); }
+.hero-rolar {
+  position: absolute; left: 50%; bottom: 22px; translate: -50% 0; z-index: 2;
+  width: 26px; height: 42px; border: 1.5px solid rgba(233, 230, 222, .35); border-radius: 14px;
+}
+.hero-rolar span {
+  position: absolute; left: 50%; top: 8px; width: 4px; height: 8px; margin-left: -2px;
+  border-radius: 2px; background: var(--ouro); animation: rolar-dica 1.8s ease-in-out infinite;
+}
+@keyframes rolar-dica { 0% { opacity: 0; transform: translateY(0); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(14px); } }
+
+/* Entrada */
+.hero-texto-bloco > *, .hero-arte { animation: subir .9s cubic-bezier(.2, .7, .2, 1) both; }
+.hero-texto-bloco > :nth-child(2) { animation-delay: .08s; }
+.hero-texto-bloco > :nth-child(3) { animation-delay: .16s; }
+.hero-texto-bloco > :nth-child(4) { animation-delay: .24s; }
+.hero-texto-bloco > :nth-child(5) { animation-delay: .32s; }
+.hero-arte { animation-delay: .2s; animation-duration: 1.3s; }
+@keyframes subir { from { opacity: 0; transform: translateY(18px); } }
+
+@media (max-width: 860px) {
+  .hero { padding-top: 32px; }
+  .hero-conteudo { grid-template-columns: 1fr; text-align: center; }
+  .hero-arte { order: -1; }
+  .hero-texto, .hero-rotulo { margin-left: auto; margin-right: auto; }
+  .hero-acoes, .hero-numeros { justify-content: center; }
+  .hero-marca, .uivo { width: clamp(170px, 46vw, 260px); }
+  .hero-titulo { font-size: clamp(30px, 9vw, 44px); }
+  .troca { display: block; min-height: 1.08em; }
+  .troca + br { display: none; }
+  .hero-nome { display: none; }
+  .ornamento { display: none; }
+  .hero-rolar { display: none; }
+}
 
 .botao {
   display: inline-flex; align-items: center; justify-content: center;
@@ -142,7 +214,7 @@ h3 { margin: 0; font-size: 19px; font-weight: 600; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  * { transition: none !important; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
 }
 
 /* Tecnologias: carrossel infinito em duas faixas */
@@ -177,3 +249,23 @@ h3 { margin: 0; font-size: 19px; font-weight: 600; }
   .faixa ul { animation: none; flex-wrap: wrap; flex: 1; }
   .faixa ul[aria-hidden] { display: none; }
 }
+
+/* Projetos em destaque, com preview do site */
+.grade-destaques { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 24px; margin-bottom: 24px; }
+.projeto-destaque { padding: 0; overflow: hidden; gap: 0; }
+.projeto-corpo { display: flex; flex-direction: column; gap: 14px; padding: 22px 26px 26px; flex: 1; }
+.janela { display: block; text-decoration: none; background: #0B0C12; border-bottom: 1px solid var(--borda); }
+.janela-barra { display: flex; align-items: center; gap: 6px; padding: 10px 14px; }
+.janela-barra i { width: 10px; height: 10px; border-radius: 50%; background: #2C3040; }
+.janela-barra i:first-child { background: #C76A5C; }
+.janela-barra i:nth-child(2) { background: #D9B56A; }
+.janela-barra i:nth-child(3) { background: #6FAF85; }
+.janela-url {
+  flex: 1; margin-left: 10px; padding: 4px 12px; border-radius: 999px;
+  background: var(--fundo-2); color: var(--texto-2); font-size: 12.5px; text-align: center;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+.janela-tela { display: block; aspect-ratio: 16 / 10; overflow: hidden; }
+.janela-tela img { width: 100%; height: 100%; object-fit: cover; object-position: top; transition: transform .6s cubic-bezier(.2, .7, .2, 1); }
+.projeto-destaque:hover .janela-tela img { transform: scale(1.04); }
+.projeto-destaque:hover .janela-url { color: var(--ouro); }

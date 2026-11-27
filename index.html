@@ -32,15 +32,37 @@
 
   <main>
     <section id="inicio" class="hero">
-      <img class="hero-marca" src="img/marca.svg" alt="Logo da Yadzeev: um lobo uivando diante da lua" width="280" height="280">
-      <h1>YADZEEV</h1>
-      <div class="ornamento" aria-hidden="true"><span></span><i></i><span></span></div>
-      <p class="hero-sub">Desenvolvimento de software</p>
-      <p class="hero-texto">Sites, sistemas, aplicativos e bots feitos sob medida, do primeiro esboço até o servidor no ar.</p>
-      <div class="hero-acoes">
-        <a class="botao botao-ouro" href="#contato">Fale com a gente</a>
-        <a class="botao" href="#projetos">Ver projetos</a>
+      <canvas class="hero-ceu" id="ceu" aria-hidden="true"></canvas>
+      <div class="hero-conteudo">
+        <div class="hero-texto-bloco">
+          <p class="rotulo hero-rotulo">Desenvolvimento de software</p>
+          <h1 class="hero-titulo">Criamos <span class="troca"><span id="troca">sites</span><i class="cursor" aria-hidden="true"></i></span><br>do esboço ao servidor.</h1>
+          <p class="hero-texto">Software sob medida para negócios, comunidades e jogos. A gente desenha, programa, hospeda e cuida depois que entra no ar.</p>
+          <div class="hero-acoes">
+            <a class="botao botao-ouro" href="#contato">Fale com a gente</a>
+            <a class="botao" href="#projetos">Ver projetos</a>
+          </div>
+          <ul class="hero-numeros">
+            <li><b>2</b> sites no ar</li>
+            <li><b>1</b> bot em uso</li>
+            <li><b>100%</b> hospedagem própria</li>
+          </ul>
+        </div>
+        <div class="hero-arte" id="hero-arte">
+          <div class="hero-lua">
+            <div class="lua-halo" aria-hidden="true"></div>
+            <span class="uivo" aria-hidden="true"></span><span class="uivo" aria-hidden="true"></span><span class="uivo" aria-hidden="true"></span>
+            <img class="hero-marca" src="img/marca.svg" alt="Logo da Yadzeev: um lobo uivando diante da lua" width="360" height="360">
+          </div>
+          <p class="hero-nome" aria-hidden="true">YADZEEV</p>
+          <div class="ornamento" aria-hidden="true"><span></span><i></i><span></span></div>
+        </div>
       </div>
+      <svg class="hero-floresta" viewBox="0 0 1600 260" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path class="arvores-longe" d="M0 230 L-34 192 L-26 178 L-30 166 L-25 151 L-26 144 L-23 130 L-20 112 L-17 130 L-14 144 L-15 151 L-10 166 L-14 178 L-6 192 L-3 185 L6 168 L2 154 L9 138 L6 129 L11 113 L14 93 L18 113 L22 129 L20 138 L26 154 L22 168 L31 185 L49 185 L55 174 L52 164 L56 153 L55 147 L58 136 L60 123 L63 136 L66 147 L64 153 L69 164 L65 174 L72 185 L77 185 L87 170 L82 157 L89 142 L87 134 L91 119 L95 100 L98 119 L103 134 L100 142 L107 157 L103 170 L112 185 L113 191 L124 173 L118 159 L126 141 L124 132 L129 115 L133 93 L137 115 L142 132 L140 141 L148 159 L142 173 L153 191 L156 194 L167 173 L161 155 L170 134 L167 123 L172 102 L176 76 L180 102 L186 123 L183 134 L191 155 L185 173 L197 194 L204 188 L211 175 L208 165 L212 153 L211 147 L214 134 L216 119 L219 134 L222 147 L220 153 L225 165 L222 175 L228 188 L257 192 L265 179 L261 168 L267 156 L265 149 L268 136 L271 121 L274 136 L277 149 L276 156 L281 168 L277 179 L285 192 L298 185 L306 168 L302 154 L308 137 L306 129 L310 112 L314 92 L317 112 L321 129 L319 137 L325 154 L321 168 L330 185 L332 188 L343 170 L338 154 L345 136 L343 127 L347 109 L351 87 L355 109 L360 127 L357 136 L365 154 L360 170 L370 188 L384 194 L393 178 L388 165 L395 149 L392 141 L396 126 L400 106 L403 126 L407 141 L405 149 L411 165 L407 178 L416 194 L437 190 L445 177 L441 166 L447 152 L445 146 L448 132 L451 116 L454 132 L458 146 L456 152 L462 166 L458 177 L466 190 L489 196 L499 177 L494 162 L502 143 L499 134 L504 115 L508 92 L512 115 L516 134 L514 143 L521 162 L516 177 L527 196 L526 186 L535 171 L531 158 L538 142 L535 135 L540 119 L543 101 L547 119 L551 135 L549 142 L555 158 L551 171 L560 186 L576 193 L583 182 L580 173 L585 161 L583 156 L586 145 L589 131 L591 145 L594 156 L593 161 L598 173 L594 182 L601 193 L616 192 L628 172 L622 155 L630 135 L627 125 L633 105 L637 80 L641 105 L646 125 L643 135 L652 155 L646 172 L657 192 L668 194 L677 177 L673 163 L680 146 L677 137 L682 120 L685 99 L689 120 L694 137 L691 146 L698 163 L693 177 L703 194 L727 185 L736 169 L731 156 L738 140 L736 132 L740 116 L744 96 L747 116 L752 132 L750 140 L756 156 L752 169 L761 185 L775 194 L786 176 L781 161 L789 143 L786 135 L791 117 L796 95 L800 117 L805 135 L802 143 L810 161 L805 176 L816 194 L819 184 L828 169 L824 157 L830 142 L828 134 L832 119 L836 101 L839 119 L843 134 L841 142 L847 157 L843 169 L852 184 L868 185 L875 172 L872 162 L876 149 L875 143 L878 130 L880 115 L883 130 L886 143 L884 149 L889 162 L886 172 L893 185 L922 189 L928 176 L925 166 L930 154 L928 148 L931 136 L934 121 L936 136 L940 148 L938 154 L943 166 L939 176 L946 189 L978 191 L985 179 L982 169 L986 158 L985 152 L988 140 L990 126 L993 140 L996 152 L994 158 L999 169 L996 179 L1003 191 L1025 187 L1037 168 L1031 151 L1040 132 L1037 122 L1042 102 L1047 78 L1052 102 L1057 122 L1054 132 L1063 151 L1057 168 L1069 187 L1074 195 L1083 181 L1079 169 L1085 154 L1083 147 L1087 132 L1091 114 L1094 132 L1098 147 L1096 154 L1103 169 L1098 181 L1107 195 L1114 187 L1121 174 L1118 164 L1123 151 L1121 144 L1124 132 L1127 116 L1130 132 L1133 144 L1131 151 L1136 164 L1133 174 L1140 187 L1155 184 L1165 167 L1160 153 L1167 135 L1165 127 L1169 110 L1173 89 L1176 110 L1180 127 L1178 135 L1185 153 L1180 167 L1190 184 L1200 195 L1209 181 L1205 168 L1211 154 L1209 146 L1213 131 L1216 113 L1220 131 L1224 146 L1221 154 L1228 168 L1223 181 L1232 195 L1250 192 L1260 176 L1255 162 L1262 146 L1259 138 L1264 121 L1268 101 L1271 121 L1276 138 L1273 146 L1280 162 L1276 176 L1285 192 L1278 194 L1291 174 L1285 157 L1294 136 L1291 126 L1296 106 L1301 81 L1306 106 L1312 126 L1309 136 L1318 157 L1311 174 L1324 194 L1340 185 L1348 170 L1344 158 L1350 143 L1348 135 L1352 120 L1355 102 L1359 120 L1363 135 L1360 143 L1367 158 L1362 170 L1371 185 L1394 187 L1400 175 L1397 165 L1402 154 L1400 148 L1403 137 L1405 123 L1407 137 L1410 148 L1409 154 L1413 165 L1410 175 L1416 187 L1428 184 L1436 170 L1432 157 L1437 143 L1435 136 L1439 121 L1442 104 L1445 121 L1448 136 L1446 143 L1452 157 L1448 170 L1456 184 L1466 184 L1472 172 L1469 162 L1474 151 L1472 145 L1475 133 L1478 118 L1480 133 L1484 145 L1482 151 L1487 162 L1483 172 L1490 184 L1517 187 L1527 170 L1522 155 L1529 138 L1527 129 L1531 111 L1534 90 L1538 111 L1542 129 L1540 138 L1547 155 L1542 170 L1551 187 L1562 194 L1570 179 L1566 167 L1572 152 L1570 145 L1573 130 L1576 112 L1579 130 L1583 145 L1581 152 L1586 167 L1583 179 L1590 194 L1619 185 L1628 169 L1624 156 L1631 140 L1628 132 L1633 116 L1636 97 L1639 116 L1644 132 L1641 140 L1648 156 L1643 169 L1653 185 L1660 230 L1660 260 L-20 260 Z"/>
+        <path class="arvores-perto" d="M0 272 L-38 236 L-28 218 L-33 204 L-26 186 L-28 177 L-24 160 L-20 139 L-16 160 L-12 177 L-14 186 L-7 204 L-12 218 L-2 236 L16 232 L24 219 L20 209 L26 196 L24 189 L27 176 L30 160 L34 176 L37 189 L35 196 L41 209 L37 219 L45 232 L61 232 L72 212 L66 195 L74 174 L71 164 L76 144 L80 119 L84 144 L89 164 L87 174 L94 195 L89 212 L100 232 L136 229 L151 204 L144 183 L155 158 L151 146 L158 121 L163 90 L169 121 L176 146 L172 158 L183 183 L176 204 L191 229 L205 232 L215 217 L210 205 L217 190 L214 182 L219 167 L222 149 L226 167 L230 182 L228 190 L234 205 L230 217 L239 232 L280 236 L290 218 L285 204 L292 187 L289 178 L294 161 L297 139 L301 161 L305 178 L303 187 L310 204 L305 218 L315 236 L353 236 L368 211 L361 190 L372 165 L368 153 L375 128 L381 98 L386 128 L394 153 L390 165 L401 190 L393 211 L409 236 L437 230 L447 214 L442 201 L449 185 L447 177 L451 162 L454 142 L458 162 L462 177 L460 185 L466 201 L462 214 L471 230 L486 229 L494 216 L490 205 L495 192 L493 186 L497 173 L499 157 L502 173 L505 186 L504 192 L509 205 L505 216 L513 229 L544 237 L559 211 L551 189 L562 163 L558 149 L565 123 L571 91 L577 123 L584 149 L580 163 L591 189 L584 211 L599 237 L628 229 L643 202 L635 180 L646 154 L642 141 L649 114 L655 82 L660 114 L667 141 L663 154 L674 180 L667 202 L682 229 L692 233 L701 218 L697 205 L703 190 L701 182 L705 167 L708 148 L711 167 L715 182 L713 190 L719 205 L715 218 L723 233 L762 234 L776 209 L769 189 L779 164 L776 151 L782 127 L788 97 L793 127 L800 151 L796 164 L806 189 L799 209 L814 234 L849 237 L857 223 L853 212 L859 198 L857 191 L861 177 L864 160 L867 177 L871 191 L869 198 L875 212 L871 223 L879 237 L914 228 L928 205 L921 185 L931 162 L928 150 L934 127 L939 98 L944 127 L950 150 L947 162 L957 185 L950 205 L964 228 L995 238 L1006 220 L1001 206 L1008 188 L1006 180 L1011 162 L1015 141 L1019 162 L1024 180 L1021 188 L1029 206 L1023 220 L1034 238 L1053 235 L1065 216 L1059 201 L1068 183 L1065 173 L1070 155 L1074 133 L1079 155 L1084 173 L1081 183 L1090 201 L1084 216 L1096 235 L1111 237 L1119 222 L1115 210 L1121 196 L1119 189 L1122 174 L1125 157 L1128 174 L1132 189 L1130 196 L1135 210 L1132 222 L1139 237 L1185 238 L1194 223 L1190 211 L1196 196 L1194 189 L1198 174 L1201 156 L1205 174 L1209 189 L1207 196 L1213 211 L1209 223 L1218 238 L1253 228 L1263 210 L1258 195 L1266 178 L1263 169 L1268 151 L1272 130 L1276 151 L1280 169 L1278 178 L1285 195 L1280 210 L1291 228 L1287 232 L1303 206 L1296 184 L1307 157 L1303 144 L1310 117 L1316 85 L1322 117 L1330 144 L1326 157 L1337 184 L1329 206 L1345 232 L1376 236 L1388 217 L1382 201 L1391 183 L1388 173 L1393 154 L1398 131 L1402 154 L1408 173 L1405 183 L1413 201 L1407 217 L1419 236 L1434 229 L1443 213 L1438 199 L1445 183 L1443 175 L1447 159 L1450 139 L1454 159 L1458 175 L1455 183 L1462 199 L1458 213 L1467 229 L1501 228 L1510 211 L1505 198 L1512 181 L1510 173 L1514 157 L1518 137 L1521 157 L1525 173 L1523 181 L1530 198 L1525 211 L1535 228 L1579 233 L1590 215 L1585 201 L1592 183 L1589 174 L1594 156 L1598 135 L1602 156 L1607 174 L1604 183 L1611 201 L1606 215 L1617 233 L1660 272 L1660 260 L-20 260 Z"/>
+      </svg>
+      <a class="hero-rolar" href="#servicos" aria-label="Rolar para os serviços"><span></span></a>
     </section>
 
     <section id="servicos" class="secao">
@@ -53,7 +75,7 @@
         </article>
         <article class="servico">
           <h3>Aplicativos</h3>
-          <p>Apps para Android, iOS e web a partir de um só código, com servidor próprio quando precisa.</p>
+          <p>Apps para Android e web a partir de um só código, com servidor próprio quando precisa.</p>
         </article>
         <article class="servico">
           <h3>Bots e automações</h3>
@@ -91,25 +113,39 @@
     <section id="projetos" class="secao">
       <p class="rotulo">Portfólio</p>
       <h2>Projetos</h2>
+      <div class="grade-destaques">
+        <article class="projeto projeto-destaque">
+          <a class="janela" href="https://tavolat20.com.br" target="_blank" rel="noopener" aria-label="Abrir Távola (tavolat20.com.br)">
+            <span class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span class="janela-url">tavolat20.com.br</span></span>
+            <span class="janela-tela"><img src="img/projetos/tavola.jpg" alt="Página inicial da Távola, com a mesa de jogo no computador e no celular" width="1280" height="800" loading="lazy"></span>
+          </a>
+          <div class="projeto-corpo">
+            <div class="projeto-topo">
+              <h3>Távola</h3>
+              <span class="selo selo-ar">No ar</span>
+            </div>
+            <p>Mesa virtual de RPG para Tormenta20: fichas, arena com mapa, bestiário e mestre e jogadores sincronizados em tempo real, até pelo celular.</p>
+            <ul class="tags"><li>TypeScript</li><li>React</li><li>Vite</li><li>Node</li><li>WebSocket</li><li>PostgreSQL</li></ul>
+            <a class="projeto-link" href="https://tavolat20.com.br" target="_blank" rel="noopener">Visitar tavolat20.com.br <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="projeto projeto-destaque">
+          <a class="janela" href="https://gatunoestrelas.com.br" target="_blank" rel="noopener" aria-label="Abrir Gatuno de Estrelas (gatunoestrelas.com.br)">
+            <span class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span class="janela-url">gatunoestrelas.com.br</span></span>
+            <span class="janela-tela"><img src="img/projetos/gatuno.jpg" alt="Página inicial do Gatuno de Estrelas, dividida entre Histórias e Jogos" width="1280" height="800" loading="lazy"></span>
+          </a>
+          <div class="projeto-corpo">
+            <div class="projeto-topo">
+              <h3>Gatuno de Estrelas</h3>
+              <span class="selo selo-ar">No ar</span>
+            </div>
+            <p>Portal de um estúdio indie e sua comunidade: jogos para baixar, mangás e light novels por capítulo, feed social e chat em tempo real.</p>
+            <ul class="tags"><li>Python</li><li>Django</li><li>Channels</li><li>Tailwind</li><li>PostgreSQL</li></ul>
+            <a class="projeto-link" href="https://gatunoestrelas.com.br" target="_blank" rel="noopener">Visitar gatunoestrelas.com.br <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+      </div>
       <div class="grade-projetos">
-        <article class="projeto">
-          <div class="projeto-topo">
-            <h3>Távola</h3>
-            <span class="selo selo-ar">No ar</span>
-          </div>
-          <p>Mesa virtual de RPG para Tormenta20: fichas, arena com mapa, bestiário e mestre e jogadores sincronizados em tempo real, até pelo celular.</p>
-          <ul class="tags"><li>TypeScript</li><li>Node</li><li>WebSocket</li><li>PostgreSQL</li></ul>
-          <a class="projeto-link" href="https://tavolat20.com.br" target="_blank" rel="noopener">tavolat20.com.br <span aria-hidden="true">↗</span></a>
-        </article>
-        <article class="projeto">
-          <div class="projeto-topo">
-            <h3>Gatuno de Estrelas</h3>
-            <span class="selo selo-ar">No ar</span>
-          </div>
-          <p>Portal de um estúdio indie e sua comunidade: jogos para baixar, mangás e light novels por capítulo, feed social e chat em tempo real.</p>
-          <ul class="tags"><li>Python</li><li>Django</li><li>Channels</li><li>PostgreSQL</li></ul>
-          <a class="projeto-link" href="https://gatunoestrelas.com.br" target="_blank" rel="noopener">gatunoestrelas.com.br <span aria-hidden="true">↗</span></a>
-        </article>
         <article class="projeto">
           <div class="projeto-topo">
             <h3>Nevana</h3>
@@ -175,6 +211,98 @@
   </footer>
 
   <script>
+    // Título que troca de palavra, como se fosse digitado
+    (function () {
+      var el = document.getElementById('troca');
+      var palavras = ['sites', 'aplicativos', 'bots', 'sistemas', 'jogos'];
+      var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (calmo) return;
+      var i = 0, txt = palavras[0], apagando = true;
+      function passo() {
+        if (apagando) {
+          txt = txt.slice(0, -1);
+          if (!txt) { apagando = false; i = (i + 1) % palavras.length; }
+          el.textContent = txt || '\u200b';
+          setTimeout(passo, txt ? 55 : 260);
+        } else {
+          txt = palavras[i].slice(0, txt.length + 1);
+          el.textContent = txt;
+          if (txt === palavras[i]) { apagando = true; setTimeout(passo, 2200); }
+          else setTimeout(passo, 85);
+        }
+      }
+      setTimeout(passo, 2400);
+    })();
+
+    // Céu: estrelas piscando e, de vez em quando, uma estrela cadente
+    (function () {
+      var cv = document.getElementById('ceu'), ctx = cv.getContext('2d');
+      var calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var estrelas = [], cadente = null, proxima = 3000, w, h, dpr, visivel = true, ultimo = 0;
+      function montar() {
+        dpr = Math.min(devicePixelRatio || 1, 2);
+        w = cv.clientWidth; h = cv.clientHeight;
+        cv.width = w * dpr; cv.height = h * dpr; ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        var n = Math.round(w * h / 2600);
+        estrelas = [];
+        for (var k = 0; k < n; k++) estrelas.push({
+          x: Math.random() * w, y: Math.pow(Math.random(), 1.6) * h * .85,
+          r: Math.random() < .08 ? 1.5 + Math.random() : .4 + Math.random() * .9,
+          f: Math.random() * 6.3, v: .6 + Math.random() * 1.6,
+          ouro: Math.random() < .18
+        });
+        if (calmo) desenhar(0);
+      }
+      function desenhar(t) {
+        ctx.clearRect(0, 0, w, h);
+        for (var k = 0; k < estrelas.length; k++) {
+          var e = estrelas[k], a = calmo ? .7 : .35 + .65 * (.5 + .5 * Math.sin(e.f + t / 1000 * e.v));
+          ctx.globalAlpha = a * (1 - e.y / h * .5);
+          ctx.fillStyle = e.ouro ? '#EBCF92' : '#E9E6DE';
+          ctx.beginPath(); ctx.arc(e.x, e.y, e.r, 0, 6.283); ctx.fill();
+        }
+        if (cadente) {
+          var c = cadente, p = (t - c.t0) / c.dur;
+          if (p >= 1) cadente = null; else {
+            var x = c.x + c.dx * p, y = c.y + c.dy * p;
+            var g = ctx.createLinearGradient(x, y, x - c.dx * .25, y - c.dy * .25);
+            g.addColorStop(0, 'rgba(235,207,146,.95)'); g.addColorStop(1, 'rgba(235,207,146,0)');
+            ctx.globalAlpha = Math.sin(p * Math.PI);
+            ctx.strokeStyle = g; ctx.lineWidth = 1.6; ctx.lineCap = 'round';
+            ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x - c.dx * .25, y - c.dy * .25); ctx.stroke();
+          }
+        }
+        ctx.globalAlpha = 1;
+      }
+      function quadro(t) {
+        if (visivel && !document.hidden) {
+          if (!cadente && t > proxima) {
+            var ang = .35 + Math.random() * .35, dist = 260 + Math.random() * 260;
+            cadente = { x: Math.random() * w * .8, y: Math.random() * h * .35, dx: Math.cos(ang) * dist, dy: Math.sin(ang) * dist, t0: t, dur: 900 + Math.random() * 500 };
+            proxima = t + 5000 + Math.random() * 7000;
+          }
+          desenhar(t);
+        }
+        requestAnimationFrame(quadro);
+      }
+      montar();
+      var rt; addEventListener('resize', function () { clearTimeout(rt); rt = setTimeout(montar, 150); });
+      if ('IntersectionObserver' in window) new IntersectionObserver(function (es) { visivel = es[0].isIntersecting; }).observe(cv);
+      if (!calmo) requestAnimationFrame(quadro);
+    })();
+
+    // A lua acompanha levemente o mouse
+    (function () {
+      var arte = document.getElementById('hero-arte'), hero = document.getElementById('inicio');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches || !matchMedia('(pointer: fine)').matches) return;
+      hero.addEventListener('pointermove', function (e) {
+        var r = hero.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        arte.style.transform = 'translate(' + (x * -18).toFixed(1) + 'px,' + (y * -12).toFixed(1) + 'px)';
+      });
+      hero.addEventListener('pointerleave', function () { arte.style.transform = ''; });
+    })();
+
     document.getElementById('ano').textContent = new Date().getFullYear();
     document.getElementById('formulario').addEventListener('submit', function (e) {
       e.preventDefault();
