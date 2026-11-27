@@ -144,3 +144,36 @@ h3 { margin: 0; font-size: 19px; font-weight: 600; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Tecnologias: carrossel infinito em duas faixas */
+.secao-curta { padding-bottom: 32px; }
+.tec-texto { margin: -16px 0 0; color: var(--texto-2); max-width: 560px; }
+.tecnologias { padding-bottom: 40px; }
+.carrossel {
+  display: flex; flex-direction: column; gap: 14px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+}
+.faixa { display: flex; overflow: hidden; }
+.faixa ul {
+  display: flex; flex: none; gap: 14px; margin: 0; padding: 0 14px 0 0; list-style: none;
+  animation: rolar 48s linear infinite;
+}
+.faixa-volta ul { animation-direction: reverse; animation-duration: 56s; }
+.carrossel:hover ul { animation-play-state: paused; }
+.faixa li {
+  display: flex; align-items: center; gap: 10px; flex: none;
+  padding: 12px 20px; border-radius: 999px;
+  background: var(--fundo-2); border: 1px solid var(--borda);
+  color: var(--texto-2); font-weight: 500; font-size: 15px; white-space: nowrap;
+  transition: color .2s, border-color .2s;
+}
+.faixa li svg { width: 22px; height: 22px; fill: currentColor; transition: fill .2s; }
+.faixa li:hover { color: var(--texto); border-color: var(--cor); }
+.faixa li:hover svg { fill: var(--cor); }
+@keyframes rolar { to { transform: translateX(-100%); } }
+@media (prefers-reduced-motion: reduce) {
+  .carrossel { -webkit-mask-image: none; mask-image: none; padding: 0 clamp(16px, 4vw, 48px); max-width: 1120px; margin: 0 auto; }
+  .faixa ul { animation: none; flex-wrap: wrap; flex: 1; }
+  .faixa ul[aria-hidden] { display: none; }
+}
